@@ -1,0 +1,115 @@
+{
+  "schema": "welthus_evalplus_100pct_proof.v1",
+  "lab": "Welthus Research",
+  "base_model": "deepseek-chat",
+  "openai_spend_usd": 0.0,
+  "generated_at_utc": "2026-12-02T02:50:40Z",
+  "humaneval_plus": {
+    "dataset": "humaneval",
+    "n_tasks": 164,
+    "solo": {
+      "samples_jsonl": "state/evalplus_100pct/humaneval_solo.jsonl",
+      "eval_results_json": "state/evalplus_100pct/humaneval_solo_eval_results.json",
+      "wall_s": 0.0,
+      "base": {
+        "passed": 159,
+        "total": 164,
+        "pct": 96.95,
+        "wilson95_pct": [
+          93.06,
+          98.69
+        ]
+      },
+      "base_plus": {
+        "passed": 149,
+        "total": 164,
+        "pct": 90.85,
+        "wilson95_pct": [
+          85.46,
+          94.38
+        ]
+      },
+      "cli_rc": 0,
+      "cli_tail": "cached_eval_results"
+    },
+    "welthus": {
+      "samples_jsonl": "state/evalplus_100pct/humaneval_welthus.jsonl",
+      "eval_results_json": "state/evalplus_100pct/humaneval_welthus_eval_results.json",
+      "wall_s": 23.79,
+      "base": {
+        "passed": 158,
+        "total": 164,
+        "pct": 96.34,
+        "wilson95_pct": [
+          92.25,
+          98.31
+        ]
+      },
+      "base_plus": {
+        "passed": 152,
+        "total": 164,
+        "pct": 92.68,
+        "wilson95_pct": [
+          87.65,
+          95.77
+        ]
+      },
+      "cli_rc": 0,
+      "cli_tail": "\n 79%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589  | 130/164 [00:03<00:00, 41.53it/s]\n 84%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258e | 137/164 [00:03<00:00, 46.87it/s]\n 87%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258b | 142/164 [00:03<00:00, 45.75it/s]\n 90%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589 | 147/164 [00:03<00:00, 44.67it/s]\n 93%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258e| 153/164 [00:04<00:00, 44.17it/s]\n 96%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258b| 158/164 [00:04<00:00, 44.92it/s]\n 99%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589| 163/164 [00:05<00:00,  8.48it/s]\n100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 164/164 [00:08<00:00, 20.43it/s]"
+    }
+  },
+  "mbpp_plus": {
+    "dataset": "mbpp",
+    "n_tasks": 378,
+    "solo": {
+      "samples_jsonl": "state/evalplus_100pct/mbpp_solo.jsonl",
+      "eval_results_json": "state/evalplus_100pct/mbpp_solo_eval_results.json",
+      "wall_s": 0.0,
+      "base": {
+        "passed": 358,
+        "total": 378,
+        "pct": 94.71,
+        "wilson95_pct": [
+          91.97,
+          96.55
+        ]
+      },
+      "base_plus": {
+        "passed": 308,
+        "total": 378,
+        "pct": 81.48,
+        "wilson95_pct": [
+          77.26,
+          85.07
+        ]
+      },
+      "cli_rc": 0,
+      "cli_tail": "cached_eval_results"
+    },
+    "welthus": {
+      "samples_jsonl": "state/evalplus_100pct/mbpp_welthus.jsonl",
+      "eval_results_json": "state/evalplus_100pct/mbpp_welthus_eval_results.json",
+      "wall_s": 148.53,
+      "base": {
+        "passed": 362,
+        "total": 378,
+        "pct": 95.77,
+        "wilson95_pct": [
+          93.24,
+          97.38
+        ]
+      },
+      "base_plus": {
+        "passed": 300,
+        "total": 378,
+        "pct": 79.37,
+        "wilson95_pct": [
+          75.0,
+          83.14
+        ]
+      },
+      "cli_rc": 0,
+      "cli_tail": "\n 93%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258e| 351/378 [00:15<00:00, 32.68it/s]\n 94%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258d| 357/378 [00:15<00:00, 36.48it/s]\n 96%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258c| 362/378 [00:15<00:00, 35.17it/s]\n 97%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258b| 366/378 [00:15<00:00, 35.65it/s]\n 98%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258a| 370/378 [00:16<00:00, 31.21it/s]\n 99%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589| 374/378 [00:16<00:00, 27.23it/s]\n100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 378/378 [00:16<00:00, 19.63it/s]\n100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 378/378 [00:16<00:00, 22.80it/s]"
+    }
+  }
+}
